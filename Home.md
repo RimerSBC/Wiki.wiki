@@ -36,6 +36,19 @@ Battery options:
 16850 battery socket with onboard charger
 
 
+***
+
+## Rapid Prototyping and Development:
+
+The Rimer SPC excels in enabling quick and efficient prototyping:
+
+Powerful BSP with Shell: The board ships with a comprehensive Board Support Package (BSP) featuring a ucosR-based shell, providing a command-line interface for easy interaction and control.
+
+Built-in BASIC-D Interpreter:  A BASIC-D interpreter is integrated into the firmware, allowing for rapid development and testing of code directly on the device. 
+
+Versatile Serial Communication: The multiple UART, USART, SPI, and I2C interfaces make connecting and interacting seamlessly with a wide range of sensors, actuators, and other peripherals.
+
+
                                 +-------------------------+
                                 |       Rimer SPC        |
                                 +-------------------------+
