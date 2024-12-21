@@ -42,7 +42,7 @@ Battery options:
 
 The Rimer SPC excels in enabling quick and efficient prototyping:
 
-Powerful BSP with Shell: The board ships with a comprehensive Board Support Package (BSP) featuring a ucosR-based shell, providing a command-line interface for easy interaction and control.
+[ucosR](https://github.com/RimerSBC/Wiki/wiki/ucosR): Powerful BSP with Shell: The board ships with a comprehensive Board Support Package (BSP) featuring a FREE-RTOS-based shell, providing a command-line interface for easy interaction and control.
 
 Built-in BASIC-D Interpreter:  A BASIC-D interpreter is integrated into the firmware, allowing for rapid development and testing of code directly on the device. 
 
